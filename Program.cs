@@ -15,9 +15,16 @@ namespace _11
             estudiantes.Add(1995," Alejandra Castro");
             estudiantes.Add(2026, " Sofia Lopez");
             estudiantes.Add(2601, " Brisa cifuentes");
-            estudiantes.Add(2620,"Berta maldonado");
-            estudiantes.Add(9520, "Carla Malta");
+            estudiantes.Add(2620," Berta maldonado");
+            estudiantes.Add(9520, " Carla Malta");
 
+
+
+            Console.WriteLine(" lista de estudiantes");
+            foreach (var item in estudiantes)
+            {
+                 Console.WriteLine( item.Key + item.Value);
+            }
 
         }
     }
